@@ -1,0 +1,12 @@
+{
+  "name": "ashen-banner-pvp-relay",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lightweight WebSocket Room-Code Relay for Ashen Banner PvP 1v1 (GitHub Pages + PC crossplay)",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
